@@ -1,0 +1,28 @@
+jobs:
+  check-1:
+    name: npm test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: npm install
+      - name: npm test
+        run: npm test
+  check-2:
+    name: npx eslint --version && exit 4
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: npm install
+      - name: npx eslint --version && exit 4
+        run: npx eslint --version && exit 4
+name: Checks
+on:
+  push:
+    branches:
+      - checks/2
+permissions:
+  contents: read
