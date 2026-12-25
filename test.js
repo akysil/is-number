@@ -1,3 +1,4 @@
+// own checks
 /*!
  * is-number <https://github.com/jonschlinkert/is-number>
  *
